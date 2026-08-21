@@ -126,7 +126,7 @@ class LarixServer(BaseHTTPRequestHandler):
         .save-btn.saved {{ color: #2e6f40; }}
         .history-item {{ display: block; padding: 6px 0; text-decoration: none; color: #333; font-size: 14px; }}
         .history-item:hover {{ color: #2e6f40; }}
-    </style></head><body>
+    </style></head><body style="background: linear-gradient(to bottom, #e8f5e9 0%, #ffffff 50%, #fffde7 100%) no-repeat fixed; background-size: cover; min-height: 100vh; margin: 0;">
     <button class="menu-btn" onclick="toggleSidebar()">☰</button>
     <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
     <div class="sidebar" id="sidebar">
@@ -143,7 +143,7 @@ class LarixServer(BaseHTTPRequestHandler):
         <button onclick="clearData()" style="width:100%; background:#d32f2f; color:white; border:none; padding:10px; border-radius:4px; cursor:pointer; font-weight:bold;">Clear Data</button>
     </div>
 
-    <div class="container" style="background: linear-gradient(to bottom, #e8f5e9 0%, #ffffff 50%, #fffde7 100%); min-height: 100vh; padding: 20px; border-radius: 8px;">
+    <div class="container">
         <div style="margin-bottom: 15px;">
             <img src="/logo.png" class="main-logo" alt="LARIX Logo" onerror="this.src='https://placehold.co';">
         </div>
