@@ -143,7 +143,7 @@ class LarixServer(BaseHTTPRequestHandler):
         <button onclick="clearData()" style="width:100%; background:#d32f2f; color:white; border:none; padding:10px; border-radius:4px; cursor:pointer; font-weight:bold;">Clear Data</button>
     </div>
 
-    <div class="container">
+    <div class="container" style="background: linear-gradient(to bottom, #e8f5e9 0%, #ffffff 50%, #fffde7 100%); min-height: 100vh; padding: 20px; border-radius: 8px;">
         <div style="margin-bottom: 15px;">
             <img src="/logo.png" class="main-logo" alt="LARIX Logo" onerror="this.src='https://placehold.co';">
         </div>
