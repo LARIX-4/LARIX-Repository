@@ -147,7 +147,7 @@ class LarixServer(BaseHTTPRequestHandler):
         <div style="margin-bottom: 15px;">
             <img src="/logo.png" class="main-logo" alt="LARIX Logo" onerror="this.src='https://placehold.co';">
         </div>
-        <h1 style="color:#2e6f40; margin-bottom:5px; font-size:36px; font-weight:bold; letter-spacing:1px;">LARIX</h1>
+        <h1 style="margin: 0; margin-bottom: 5px; font-size: 4.5em; font-weight: 900; font-family: 'Arial Black', Gadget, sans-serif; letter-spacing: 2px; background: linear-gradient(to right, #1b5e20, #4caf50, #81c784, #fff176, #ffd54f); -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; filter: drop-shadow(0px 2px 3px rgba(0,0,0,0.2));">LARIX</h1>
         <div style="font-size:15px; color:#555; font-style:italic; margin-bottom:30px; line-height:1.6;">
             Development of a Web-Based Literature Indexer and Review of Related Literature Repository in<br>
             Guisguis National High School<br>
