@@ -26,7 +26,7 @@ class LarixServer(BaseHTTPRequestHandler):
                 <div class="team-member" style="margin-bottom:15px;">
                     <div class="member-name" style="font-weight:bold; color:#1e4b2b;">Ma. Samantha Sophia P. Gelido</div>
                     <div class="member-role" style="font-size:13px; font-style:italic; color:#555;">Role: Team Leader & Main Compiler</div>
-                    <div class="member-bio" style="font-size:13px; line-height:1.4;">Ma. Samantha Sophia P. Gelido is a 17-year-old STEM student at Guisguis National High School. She manages the group's task list and leads the team in gathering, checking, and putting together the reference files for the website database.</div>
+                    <div class="member-bio" style="font-size:13px; line-height:1.4;">Ma. Samantha Sophia P. Gelido is an 18-year-old STEM student at Guisguis National High School. She manages the group's task list and leads the team in gathering, checking, and putting together the reference files for the website database.</div>
                 </div>
                 <div class="team-member" style="margin-bottom:15px;">
                     <div class="member-name" style="font-weight:bold; color:#1e4b2b;">Sunshine M. Mertola</div>
