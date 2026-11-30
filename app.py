@@ -41,7 +41,7 @@ class LarixServer(BaseHTTPRequestHandler):
                 <div class="team-member" style="margin-bottom:15px;">
                     <div class="member-name" style="font-weight:bold; color:#1e4b2b;">Justine T. Dayag</div>
                     <div class="member-role" style="font-size:13px; font-style:italic; color:#555;">Role: Data Organizer & Compiler</div>
-                    <div class="member-bio" style="font-size:13px; line-height:1.4;">Justine T. Dayag is a 16-year-old STEM student at Guisguis National High School. He assists in gathering reference files, labels the database folders accurately, and helps test the platform's search functions to ensure everything works correctly.</div>
+                    <div class="member-bio" style="font-size:13px; line-height:1.4;">Justine T. Dayag is a 17-year-old STEM student at Guisguis National High School. He assists in gathering reference files, labels the database folders accurately, and helps test the platform's search functions to ensure everything works correctly.</div>
                 </div>
             </div>
         </div>
